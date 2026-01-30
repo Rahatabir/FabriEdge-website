@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #946868;
+  color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #000;
+}
+
+.logo {
+  height: 200px;
+}
+
+nav a {
+  margin-left: 25px;
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+.btn {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, silver, #999);
+  color: #000;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url("images/hero-bg.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  letter-spacing: 3px;
+}
+
+.hero-text h2 {
+  margin: 15px 0;
+  font-weight: 400;
+}
+
+.hero-text ul {
+  margin: 20px 0;
+}
+
+.hero-text li {
+  list-style: none;
+  margin-bottom: 8px;
+}
+
+.big {
+  font-size: 18px;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 80px;
+  text-align: center;
+}
+
+.products h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.product-card {
+  background: #111;
+  padding: 25px;
+  border-radius: 15px;
+  width: 280px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}
+
+.product-card img {
+  width: 100%;
+}
+
+.product-card h3 {
+  margin: 15px 0;
+}
+
+.product-card button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 20px;
+  border: none;
+  background: silver;
+  font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+  background: #141414;
+  padding: 70px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+/* CONTACT */
+.contact {
+  padding: 60px;
+  text-align: center;
+}
+
+.contact p {
+  margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  text-align: center;
+  padding: 20px;
+  color: #777;
+}
